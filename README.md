@@ -1,5 +1,24 @@
 # PCE — Photonic Collective Engine
 
-Research and engineering exploration of hybrid photonic reduction for AI inference.
+PCE explores calibrated photonic reduction for small-message tensor-parallel inference. V0.1 is a **pre-PDK numerical reference**, not a fabricated chip or measured acceleration.
 
-The initial numerical reference implementation will be reviewed in a separate change.
+- [Product & architecture specification](docs/PRODUCT_SPEC_V0.1.md)
+- [Next engineering gate](docs/NEXT_GATE.md)
+- FP64 golden SUM/AVG, signed dual-rail model, 2/4/8-rank incoherent power butterfly.
+- Local fail-closed policy prototype; exact/default stays digital.
+- Deterministic synthetic sweeps and unit tests.
+
+## Run on macOS/Linux
+Python 3.10+ and NumPy; no GPU or PDK required.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install .
+python -m unittest discover -s tests -v
+python -m pce.bench --ranks 4 --elements 2048
+python -m pce.bench --sweep results/sweep.csv
+```
+
+Results in `results/` are synthetic. Split ratios and loss parameters are hypotheses, not foundry data. Coherent fields, noise, physical timing, energy, native CCL and layout verification are future work.
+
+Next: compact field models, generic GDS/netlist and real digital workload profiling.

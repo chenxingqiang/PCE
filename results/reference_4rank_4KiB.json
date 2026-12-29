@@ -1,0 +1,121 @@
+{
+  "evidence_class": "synthetic_model_not_measurement",
+  "seed": 20261228,
+  "ranks": 4,
+  "elements_per_rank": 2048,
+  "logical_payload_bytes_per_rank_fp16": 4096,
+  "cases": [
+    {
+      "name": "ideal",
+      "dac_bits": null,
+      "adc_bits": null,
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "row_l1_residual": 0.0,
+      "synthetic_numeric_gate_pass": true,
+      "policy_path": "optical_candidate",
+      "policy_reason": "reference admission only",
+      "errors": {
+        "rmse": 5.777484535313927e-17,
+        "nrmse_rms": 1.1246113182186166e-16,
+        "p99_abs_error": 2.220446049250313e-16,
+        "max_abs_error": 2.220446049250313e-16,
+        "reference_rms": 0.5137316725982678,
+        "reference_peak": 1.8988037109375,
+        "max_rank_disagreement": 0.0
+      }
+    },
+    {
+      "name": "uniform_loss",
+      "dac_bits": null,
+      "adc_bits": null,
+      "gains": [
+        0.3162277660168379,
+        0.3162277660168379,
+        0.3162277660168379,
+        0.3162277660168379
+      ],
+      "row_l1_residual": 0.0,
+      "synthetic_numeric_gate_pass": true,
+      "policy_path": "optical_candidate",
+      "policy_reason": "reference admission only",
+      "errors": {
+        "rmse": 6.127020075585161e-17,
+        "nrmse_rms": 1.1926498603048792e-16,
+        "p99_abs_error": 2.220446049250313e-16,
+        "max_abs_error": 2.220446049250313e-16,
+        "reference_rms": 0.5137316725982678,
+        "reference_peak": 1.8988037109375,
+        "max_rank_disagreement": 0.0
+      }
+    },
+    {
+      "name": "nonuniform_stress",
+      "dac_bits": null,
+      "adc_bits": null,
+      "gains": [
+        0.3315450680323516,
+        0.32110830020664094,
+        0.31140584225588275,
+        0.3023444819241618
+      ],
+      "row_l1_residual": 0.06537092367891276,
+      "synthetic_numeric_gate_pass": false,
+      "policy_path": "digital",
+      "policy_reason": "missing qualification/health/scale/calibration",
+      "errors": {
+        "rmse": 0.03568935173811254,
+        "nrmse_rms": 0.06947080283683657,
+        "p99_abs_error": 0.09457334465197154,
+        "max_abs_error": 0.14339637036886183,
+        "reference_rms": 0.5137316725982678,
+        "reference_peak": 1.8988037109375,
+        "max_rank_disagreement": 0.23731737056373758
+      }
+    },
+    {
+      "name": "nonuniform_8bit_stress",
+      "dac_bits": 8,
+      "adc_bits": 8,
+      "gains": [
+        0.3315450680323516,
+        0.32110830020664094,
+        0.31140584225588275,
+        0.3023444819241618
+      ],
+      "row_l1_residual": 0.06537092367891276,
+      "synthetic_numeric_gate_pass": false,
+      "policy_path": "digital",
+      "policy_reason": "missing qualification/health/scale/calibration",
+      "errors": {
+        "rmse": 0.0411278284653099,
+        "nrmse_rms": 0.08005702326527837,
+        "p99_abs_error": 0.1060526901898697,
+        "max_abs_error": 0.15745943519275368,
+        "reference_rms": 0.5137316725982678,
+        "reference_peak": 1.8988037109375,
+        "max_rank_disagreement": 0.24981101493226276
+      }
+    }
+  ],
+  "amdahl_assumptions": {
+    "local_speedup": 2,
+    "extra_overhead_fraction": 0.02,
+    "uplift_by_comm_fraction": {
+      "0.1": 0.030927835051546282,
+      "0.23": 0.1049723756906078,
+      "0.4": 0.2195121951219512
+    }
+  },
+  "excluded": [
+    "coherent cross terms",
+    "noise and thermal dynamics",
+    "EO/OE timing and energy",
+    "actual GPU baseline",
+    "foundry layouts and hardware"
+  ]
+}

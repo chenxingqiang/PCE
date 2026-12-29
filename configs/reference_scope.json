@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0",
+  "workload": "tensor_parallel_decode_small_message_collective",
+  "operations": ["sum", "avg"],
+  "prototype_ranks": [2, 4],
+  "architecture_target_ranks": 8,
+  "logical_payload_KiB_per_rank": [4, 16, 64, 256],
+  "default_path": "digital",
+  "synthetic_reference_only": {
+    "seed": 20261228,
+    "max_transfer_row_l1": 0.01,
+    "min_gain": 0.1,
+    "max_nrmse_rms": 0.01,
+    "max_rank_disagreement_relative_to_reference_peak": 0.02
+  },
+  "unselected": ["PDK", "process", "wavelength", "laser", "modulation", "ADC", "DAC", "packaging"]
+}

@@ -22,3 +22,10 @@ python -m pce.bench --sweep results/sweep.csv
 Results in `results/` are synthetic. Split ratios and loss parameters are hypotheses, not foundry data. Coherent fields, noise, physical timing, energy, native CCL and layout verification are future work.
 
 Next: compact field models, generic GDS/netlist and real digital workload profiling.
+
+## P1: Field and topology intent
+- [Compact complex field models and coherence limitation](docs/P1_FIELD_AND_LAYOUT_INTENT.md)
+- `python -m pce.field_bench --ranks 4 --out results/field_4rank.json`
+- `python -m pce.topology --ranks 4 --out results/topology_4rank.json`
+
+The topology output is logical connectivity, not GDS. Coherence is an explicit model limitation; no photonic chip claim.

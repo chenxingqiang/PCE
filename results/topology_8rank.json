@@ -1,0 +1,565 @@
+{
+  "evidence_class": "logical_connectivity_not_layout",
+  "ranks": 8,
+  "stages": 3,
+  "devices": [
+    {
+      "id": "src0",
+      "kind": "source",
+      "stage": -1,
+      "lanes": [
+        0
+      ],
+      "in_ports": [],
+      "out_ports": [
+        "out"
+      ]
+    },
+    {
+      "id": "src1",
+      "kind": "source",
+      "stage": -1,
+      "lanes": [
+        1
+      ],
+      "in_ports": [],
+      "out_ports": [
+        "out"
+      ]
+    },
+    {
+      "id": "src2",
+      "kind": "source",
+      "stage": -1,
+      "lanes": [
+        2
+      ],
+      "in_ports": [],
+      "out_ports": [
+        "out"
+      ]
+    },
+    {
+      "id": "src3",
+      "kind": "source",
+      "stage": -1,
+      "lanes": [
+        3
+      ],
+      "in_ports": [],
+      "out_ports": [
+        "out"
+      ]
+    },
+    {
+      "id": "src4",
+      "kind": "source",
+      "stage": -1,
+      "lanes": [
+        4
+      ],
+      "in_ports": [],
+      "out_ports": [
+        "out"
+      ]
+    },
+    {
+      "id": "src5",
+      "kind": "source",
+      "stage": -1,
+      "lanes": [
+        5
+      ],
+      "in_ports": [],
+      "out_ports": [
+        "out"
+      ]
+    },
+    {
+      "id": "src6",
+      "kind": "source",
+      "stage": -1,
+      "lanes": [
+        6
+      ],
+      "in_ports": [],
+      "out_ports": [
+        "out"
+      ]
+    },
+    {
+      "id": "src7",
+      "kind": "source",
+      "stage": -1,
+      "lanes": [
+        7
+      ],
+      "in_ports": [],
+      "out_ports": [
+        "out"
+      ]
+    },
+    {
+      "id": "mix_s0_l0_1",
+      "kind": "mix_2x2",
+      "stage": 0,
+      "lanes": [
+        0,
+        1
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s0_l2_3",
+      "kind": "mix_2x2",
+      "stage": 0,
+      "lanes": [
+        2,
+        3
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s0_l4_5",
+      "kind": "mix_2x2",
+      "stage": 0,
+      "lanes": [
+        4,
+        5
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s0_l6_7",
+      "kind": "mix_2x2",
+      "stage": 0,
+      "lanes": [
+        6,
+        7
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s1_l0_2",
+      "kind": "mix_2x2",
+      "stage": 1,
+      "lanes": [
+        0,
+        2
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s1_l1_3",
+      "kind": "mix_2x2",
+      "stage": 1,
+      "lanes": [
+        1,
+        3
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s1_l4_6",
+      "kind": "mix_2x2",
+      "stage": 1,
+      "lanes": [
+        4,
+        6
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s1_l5_7",
+      "kind": "mix_2x2",
+      "stage": 1,
+      "lanes": [
+        5,
+        7
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s2_l0_4",
+      "kind": "mix_2x2",
+      "stage": 2,
+      "lanes": [
+        0,
+        4
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s2_l1_5",
+      "kind": "mix_2x2",
+      "stage": 2,
+      "lanes": [
+        1,
+        5
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s2_l2_6",
+      "kind": "mix_2x2",
+      "stage": 2,
+      "lanes": [
+        2,
+        6
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "mix_s2_l3_7",
+      "kind": "mix_2x2",
+      "stage": 2,
+      "lanes": [
+        3,
+        7
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "det0",
+      "kind": "detector",
+      "stage": 3,
+      "lanes": [
+        0
+      ],
+      "in_ports": [
+        "in"
+      ],
+      "out_ports": []
+    },
+    {
+      "id": "det1",
+      "kind": "detector",
+      "stage": 3,
+      "lanes": [
+        1
+      ],
+      "in_ports": [
+        "in"
+      ],
+      "out_ports": []
+    },
+    {
+      "id": "det2",
+      "kind": "detector",
+      "stage": 3,
+      "lanes": [
+        2
+      ],
+      "in_ports": [
+        "in"
+      ],
+      "out_ports": []
+    },
+    {
+      "id": "det3",
+      "kind": "detector",
+      "stage": 3,
+      "lanes": [
+        3
+      ],
+      "in_ports": [
+        "in"
+      ],
+      "out_ports": []
+    },
+    {
+      "id": "det4",
+      "kind": "detector",
+      "stage": 3,
+      "lanes": [
+        4
+      ],
+      "in_ports": [
+        "in"
+      ],
+      "out_ports": []
+    },
+    {
+      "id": "det5",
+      "kind": "detector",
+      "stage": 3,
+      "lanes": [
+        5
+      ],
+      "in_ports": [
+        "in"
+      ],
+      "out_ports": []
+    },
+    {
+      "id": "det6",
+      "kind": "detector",
+      "stage": 3,
+      "lanes": [
+        6
+      ],
+      "in_ports": [
+        "in"
+      ],
+      "out_ports": []
+    },
+    {
+      "id": "det7",
+      "kind": "detector",
+      "stage": 3,
+      "lanes": [
+        7
+      ],
+      "in_ports": [
+        "in"
+      ],
+      "out_ports": []
+    }
+  ],
+  "edges": [
+    {
+      "src": "src0.out",
+      "dst": "mix_s0_l0_1.in0",
+      "lane": 0
+    },
+    {
+      "src": "src1.out",
+      "dst": "mix_s0_l0_1.in1",
+      "lane": 1
+    },
+    {
+      "src": "src2.out",
+      "dst": "mix_s0_l2_3.in0",
+      "lane": 2
+    },
+    {
+      "src": "src3.out",
+      "dst": "mix_s0_l2_3.in1",
+      "lane": 3
+    },
+    {
+      "src": "src4.out",
+      "dst": "mix_s0_l4_5.in0",
+      "lane": 4
+    },
+    {
+      "src": "src5.out",
+      "dst": "mix_s0_l4_5.in1",
+      "lane": 5
+    },
+    {
+      "src": "src6.out",
+      "dst": "mix_s0_l6_7.in0",
+      "lane": 6
+    },
+    {
+      "src": "src7.out",
+      "dst": "mix_s0_l6_7.in1",
+      "lane": 7
+    },
+    {
+      "src": "mix_s0_l0_1.out0",
+      "dst": "mix_s1_l0_2.in0",
+      "lane": 0
+    },
+    {
+      "src": "mix_s0_l2_3.out0",
+      "dst": "mix_s1_l0_2.in1",
+      "lane": 2
+    },
+    {
+      "src": "mix_s0_l0_1.out1",
+      "dst": "mix_s1_l1_3.in0",
+      "lane": 1
+    },
+    {
+      "src": "mix_s0_l2_3.out1",
+      "dst": "mix_s1_l1_3.in1",
+      "lane": 3
+    },
+    {
+      "src": "mix_s0_l4_5.out0",
+      "dst": "mix_s1_l4_6.in0",
+      "lane": 4
+    },
+    {
+      "src": "mix_s0_l6_7.out0",
+      "dst": "mix_s1_l4_6.in1",
+      "lane": 6
+    },
+    {
+      "src": "mix_s0_l4_5.out1",
+      "dst": "mix_s1_l5_7.in0",
+      "lane": 5
+    },
+    {
+      "src": "mix_s0_l6_7.out1",
+      "dst": "mix_s1_l5_7.in1",
+      "lane": 7
+    },
+    {
+      "src": "mix_s1_l0_2.out0",
+      "dst": "mix_s2_l0_4.in0",
+      "lane": 0
+    },
+    {
+      "src": "mix_s1_l4_6.out0",
+      "dst": "mix_s2_l0_4.in1",
+      "lane": 4
+    },
+    {
+      "src": "mix_s1_l1_3.out0",
+      "dst": "mix_s2_l1_5.in0",
+      "lane": 1
+    },
+    {
+      "src": "mix_s1_l5_7.out0",
+      "dst": "mix_s2_l1_5.in1",
+      "lane": 5
+    },
+    {
+      "src": "mix_s1_l0_2.out1",
+      "dst": "mix_s2_l2_6.in0",
+      "lane": 2
+    },
+    {
+      "src": "mix_s1_l4_6.out1",
+      "dst": "mix_s2_l2_6.in1",
+      "lane": 6
+    },
+    {
+      "src": "mix_s1_l1_3.out1",
+      "dst": "mix_s2_l3_7.in0",
+      "lane": 3
+    },
+    {
+      "src": "mix_s1_l5_7.out1",
+      "dst": "mix_s2_l3_7.in1",
+      "lane": 7
+    },
+    {
+      "src": "mix_s2_l0_4.out0",
+      "dst": "det0.in",
+      "lane": 0
+    },
+    {
+      "src": "mix_s2_l1_5.out0",
+      "dst": "det1.in",
+      "lane": 1
+    },
+    {
+      "src": "mix_s2_l2_6.out0",
+      "dst": "det2.in",
+      "lane": 2
+    },
+    {
+      "src": "mix_s2_l3_7.out0",
+      "dst": "det3.in",
+      "lane": 3
+    },
+    {
+      "src": "mix_s2_l0_4.out1",
+      "dst": "det4.in",
+      "lane": 4
+    },
+    {
+      "src": "mix_s2_l1_5.out1",
+      "dst": "det5.in",
+      "lane": 5
+    },
+    {
+      "src": "mix_s2_l2_6.out1",
+      "dst": "det6.in",
+      "lane": 6
+    },
+    {
+      "src": "mix_s2_l3_7.out1",
+      "dst": "det7.in",
+      "lane": 7
+    }
+  ]
+}

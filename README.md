@@ -29,3 +29,6 @@ Next: compact field models, generic GDS/netlist and real digital workload profil
 - `python -m pce.topology --ranks 4 --out results/topology_4rank.json`
 
 The topology output is logical connectivity, not GDS. Coherence is an explicit model limitation; no photonic chip claim.
+
+## P2: Generic coupon export (optional EDA)
+On Python 3.12, install `requirements-eda.txt` then run `python -m pce.generic_eda --out-dir generated/coupons`. GitHub Actions also attempts export and readback; use its artifact only after the job succeeds. See [P2 generic coupons](docs/P2_GENERIC_COUPONS.md). Standalone generic geometries are not a complete routed PIC or foundry-ready design.

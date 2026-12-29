@@ -1,0 +1,2 @@
+# Optional generic geometry workflow, Python 3.12+
+gdsfactory==9.51.0

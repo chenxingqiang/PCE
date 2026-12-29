@@ -1,0 +1,24 @@
+name: Generic PIC coupon export
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  coupon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      QT_QPA_PLATFORM: offscreen
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install . -r requirements-eda.txt
+      - run: python -m unittest discover -s tests -p test_eda_optional.py -v
+      - run: python -m pce.generic_eda --out-dir generated/coupons
+      - uses: actions/upload-artifact@v4
+        with:
+          name: generic-pic-coupons-not-foundry-ready
+          path: generated/coupons/
+          if-no-files-found: error

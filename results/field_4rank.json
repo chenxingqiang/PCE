@@ -1,0 +1,105 @@
+{
+  "evidence_class": "synthetic_forward_field_model_not_measurement",
+  "ranks": 4,
+  "seed": 20261229,
+  "samples": 16384,
+  "ideal_incoherent_power": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "matched_phase_cases": [
+    {
+      "coherence_fraction": 0.0,
+      "power": [
+        1.0000000000000004,
+        1.0000000000000004,
+        1.0000000000000004,
+        1.0000000000000004
+      ],
+      "max_abs_error": 4.440892098500626e-16,
+      "total_output_power": 4.000000000000002
+    },
+    {
+      "coherence_fraction": 0.01,
+      "power": [
+        1.0300000000000005,
+        0.9900000000000004,
+        0.9900000000000004,
+        0.9900000000000004
+      ],
+      "max_abs_error": 0.03000000000000047,
+      "total_output_power": 4.000000000000002
+    },
+    {
+      "coherence_fraction": 0.05,
+      "power": [
+        1.1500000000000006,
+        0.9500000000000004,
+        0.9500000000000004,
+        0.9500000000000004
+      ],
+      "max_abs_error": 0.15000000000000058,
+      "total_output_power": 4.000000000000002
+    },
+    {
+      "coherence_fraction": 0.1,
+      "power": [
+        1.3000000000000005,
+        0.9000000000000004,
+        0.9000000000000004,
+        0.9000000000000005
+      ],
+      "max_abs_error": 0.3000000000000005,
+      "total_output_power": 4.000000000000002
+    },
+    {
+      "coherence_fraction": 0.25,
+      "power": [
+        1.7500000000000009,
+        0.7500000000000004,
+        0.7500000000000004,
+        0.7500000000000003
+      ],
+      "max_abs_error": 0.7500000000000009,
+      "total_output_power": 4.000000000000002
+    },
+    {
+      "coherence_fraction": 0.5,
+      "power": [
+        2.5000000000000013,
+        0.5000000000000002,
+        0.5000000000000002,
+        0.5000000000000003
+      ],
+      "max_abs_error": 1.5000000000000013,
+      "total_output_power": 4.000000000000002
+    },
+    {
+      "coherence_fraction": 1.0,
+      "power": [
+        4.000000000000002,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_abs_error": 3.0000000000000018,
+      "total_output_power": 4.000000000000002
+    }
+  ],
+  "independent_uniform_phase_mean_power": [
+    0.9980629572881914,
+    1.0003554950296427,
+    0.9995919077439948,
+    1.0019896399381727
+  ],
+  "independent_uniform_phase_max_abs_error": 0.0019896399381726937,
+  "limitations": [
+    "ideal single-mode forward transfer",
+    "no reflections",
+    "no bandwidth/noise/thermal model",
+    "coherence fraction is a hypothetical covariance mixture",
+    "random-phase averaging consumes time"
+  ]
+}

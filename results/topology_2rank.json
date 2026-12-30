@@ -1,0 +1,94 @@
+{
+  "evidence_class": "logical_connectivity_not_layout",
+  "ranks": 2,
+  "stages": 1,
+  "devices": [
+    {
+      "id": "src0",
+      "kind": "source",
+      "stage": -1,
+      "lanes": [
+        0
+      ],
+      "in_ports": [],
+      "out_ports": [
+        "out"
+      ]
+    },
+    {
+      "id": "src1",
+      "kind": "source",
+      "stage": -1,
+      "lanes": [
+        1
+      ],
+      "in_ports": [],
+      "out_ports": [
+        "out"
+      ]
+    },
+    {
+      "id": "mix_s0_l0_1",
+      "kind": "mix_2x2",
+      "stage": 0,
+      "lanes": [
+        0,
+        1
+      ],
+      "in_ports": [
+        "in0",
+        "in1"
+      ],
+      "out_ports": [
+        "out0",
+        "out1"
+      ]
+    },
+    {
+      "id": "det0",
+      "kind": "detector",
+      "stage": 1,
+      "lanes": [
+        0
+      ],
+      "in_ports": [
+        "in"
+      ],
+      "out_ports": []
+    },
+    {
+      "id": "det1",
+      "kind": "detector",
+      "stage": 1,
+      "lanes": [
+        1
+      ],
+      "in_ports": [
+        "in"
+      ],
+      "out_ports": []
+    }
+  ],
+  "edges": [
+    {
+      "src": "src0.out",
+      "dst": "mix_s0_l0_1.in0",
+      "lane": 0
+    },
+    {
+      "src": "src1.out",
+      "dst": "mix_s0_l0_1.in1",
+      "lane": 1
+    },
+    {
+      "src": "mix_s0_l0_1.out0",
+      "dst": "det0.in",
+      "lane": 0
+    },
+    {
+      "src": "mix_s0_l0_1.out1",
+      "dst": "det1.in",
+      "lane": 1
+    }
+  ]
+}
